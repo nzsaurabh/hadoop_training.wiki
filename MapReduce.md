@@ -10,6 +10,7 @@
 * Reducer:
   * applies the specified operations on the values of each key e.g. sum, padding a string
   * sorts by the first column. i.e. if columns are interchanged into value:key, sorting will be by value
+  * Multiple reducer steps can be run in sequence. Automatically uses output from previous step. For e.g. see TopMoviesChallenge_S2L14.py
 * sorting is in ascending order as strings
   * numbers treated as character strings in the first column
   * hence need to be padded by zeros e.g. yield str(sum(values)).zfill(5), key
