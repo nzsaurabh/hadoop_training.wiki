@@ -9,4 +9,4 @@
 * bucket names must be unique across all AWS accounts.
 * create EC2 key pair, depending on your operating system.
 * To log in to your instance, you must create a key pair, specify the name of the key pair when you launch the instance, and provide the private key when you connect to the instance. 
-* With Windows instances, you use the private key to obtain the administrator password and then log in using RDP. 
+* With Windows instances, you use the private key to obtain the administrator password and then log in using RDP (Remote Desktop Protocol). 
