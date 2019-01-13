@@ -13,5 +13,11 @@
 * Amazon EC2 stores the public key only, and you store the private key. Anyone who possesses your private key can decrypt your login information, so it's important that you store your private keys in a secure place.
 
 # The cluster
-* Choose Create cluster in Amazon EMR console
-* Uchoose the EC2 key pair
+* choose Create cluster in Amazon EMR console
+* choose the EC2 key pair
+* add inbound rules that allow SSH traffic from trusted clients
+** Under Security and access choose the Security groups for Master link.
+** Choose ElasticMapReduce-master from the list.
+** Choose Inbound, Edit to add a new inbound rule.
+** Scroll down through the listing of default rules and choose Add Rule at the bottom of the list.
+** For Type, select SSH. For source, select My IP.
