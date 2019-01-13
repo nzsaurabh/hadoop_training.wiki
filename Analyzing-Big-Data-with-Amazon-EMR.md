@@ -22,4 +22,5 @@
 2. Choose ElasticMapReduce-master from the list.
 3. Choose Inbound, Edit to add a new inbound rule.
 4. Scroll down through the listing of default rules and choose Add Rule at the bottom of the list.
-5. For Type, select SSH. For source, select My IP. This automatically adds the IP address of your client computer as the source address.
+5. For Type, select SSH. For source, select My IP. This automatically adds the IP address of your client computer as the source address. If IP addresses are allocated dynamically, so you may need to periodically edit security group rules to update the IP address of trusted clients.
+6. Choose ElasticMapReduce-slave from the list and repeat the steps above to allow SSH client access to core and task nodes from trusted clients.
