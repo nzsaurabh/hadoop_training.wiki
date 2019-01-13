@@ -11,3 +11,7 @@
 * To log in to your instance, you must create a key pair, specify the name of the key pair when you launch the instance, and provide the private key when you connect to the instance. 
 * With Windows instances, you use the private key to obtain the administrator password and then log in using RDP (Remote Desktop Protocol). 
 * Amazon EC2 stores the public key only, and you store the private key. Anyone who possesses your private key can decrypt your login information, so it's important that you store your private keys in a secure place.
+
+# The cluster
+* Choose Create cluster in Amazon EMR console
+* Uchoose the EC2 key pair
