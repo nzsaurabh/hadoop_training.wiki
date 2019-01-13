@@ -22,4 +22,4 @@
 2. Choose ElasticMapReduce-master from the list.
 3. Choose Inbound, Edit to add a new inbound rule.
 4. Scroll down through the listing of default rules and choose Add Rule at the bottom of the list.
-5. For Type, select SSH. For source, select My IP.
+5. For Type, select SSH. For source, select My IP. This automatically adds the IP address of your client computer as the source address.
