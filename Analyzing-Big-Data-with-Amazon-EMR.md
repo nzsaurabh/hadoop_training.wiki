@@ -30,3 +30,4 @@
 * You can also specify steps when you create a cluster,
 * or you could connect to the master node, create the script in the local file system, and run it using the command line, for example hive `-f Hive_CloudFront.q`.
 * Go to cluster > add step > Type Hive program > Script S3 location > Data / Input S3 location > Output S3 location > Add
+* After the script has run, results will be written to the Output S3 location
