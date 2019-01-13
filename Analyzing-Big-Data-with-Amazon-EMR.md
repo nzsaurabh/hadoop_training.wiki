@@ -16,8 +16,10 @@
 * choose Create cluster in Amazon EMR console
 * choose the EC2 key pair
 * add inbound rules that allow SSH traffic from trusted clients
-** Under Security and access choose the Security groups for Master link.
-** Choose ElasticMapReduce-master from the list.
-** Choose Inbound, Edit to add a new inbound rule.
-** Scroll down through the listing of default rules and choose Add Rule at the bottom of the list.
-** For Type, select SSH. For source, select My IP.
+
+## SSH
+1. Under Security and access choose the Security groups for Master link.
+2. Choose ElasticMapReduce-master from the list.
+3. Choose Inbound, Edit to add a new inbound rule.
+4. Scroll down through the listing of default rules and choose Add Rule at the bottom of the list.
+5. For Type, select SSH. For source, select My IP.
