@@ -7,3 +7,4 @@
 * specify an Amazon S3 bucket and folder to store the output data from a Hive query.
 * folder names can't end in numbers; can't have upper case letters.
 * bucket names must be unique across all AWS accounts.
+* create EC2 key pair, depending on your operating system.
